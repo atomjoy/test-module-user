@@ -1,11 +1,11 @@
 {
     "name": "atomjoy/user-module",
-    "description": "Autonomiczny moduł dla Laravel 13+",
+    "description": "Laravel 13+ package example.",
     "type": "library",
     "license": "MIT",
     "autoload": {
         "psr-4": {
-            "Mod\\User\\": "src/",
+            "Atomjoy\\Modules\\User\\": "src/",
             "Database\\Factories\\": "database/factories/",
             "Database\\Seeders\\": "database/seeders/"
         }
@@ -13,7 +13,7 @@
     "extra": {
         "laravel": {
             "providers": [
-                "Mod\\User\\UserServiceProvider"
+                "Atomjoy\\Modules\\User\\UserServiceProvider"
             ]
         }
     },
@@ -21,4 +21,3 @@
         "php": "^8.4"
     }
 }
-

@@ -1,11 +1,13 @@
-# User module
+# Laravel Package
+
+To tylko przyklad jak pisac komponent lokalny. Tutaj nie działa i nie jest podłączony w composer.json!
 
 ## Konfiguracja
 
 Dodaj w głównym pliku composer.json aplikacji.
 
 ```json
-{    
+{
     "repositories": [
         {
             "type": "path",
