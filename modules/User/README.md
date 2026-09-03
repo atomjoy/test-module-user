@@ -16,6 +16,17 @@ php artisan migrate
 
 # Zmień nazwę pliku Spatie permissions db migration
 0002_01_01_000003_create_permission_tables.php
+
+# Update
+composer update
+```
+
+## Admin Seeder
+
+Koniecznie zmień adres email i hasło!!!
+
+```sh
+    modules/User/Database/Seeders/AdminSeeder.php
 ```
 
 ## Composer
